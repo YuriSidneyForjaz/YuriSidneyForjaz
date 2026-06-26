@@ -84,11 +84,12 @@ Sou um profissional com uma trajetória acadêmica interdisciplinar, unindo a l�
 
 | Grau | Curso | Instituição | Status |
 | :--- | :--- | :--- | :--- |
-| 🎓 **Bacharelado** | **Engenharia da Computação** | UNIVESP (Pública) | *Em andamento (2023 - 2025)* |
+| 🎓 **Bacharelado** | **Engenharia de Produção** | UNIVESP (Pública) | *Em andamento (2026 - 2029)* |
+| 🎓 **Bacharelado** | **Engenharia da Computação** | UNIVESP (Pública) | *Concluído (2026)* |
 | 🎓 **Bacharelado** | **Tecnologia da Informação** | UNIVESP (Pública) | *Concluído (2023)* |
-| 📚 **Licenciatura** | **Física** | Unifran | *Em andamento (2022 - 2026)* |
+| 📚 **Licenciatura** | **Física** | Unifran | *Concluído (2026)* |
 | 📚 **Licenciatura** | **Matemática** | Unifran | *Em andamento (2024 - 2028)* |
-| 📚 **Licenciatura** | **Pedagogia** | Unifran | *Em andamento (2022 - 2025)* |
+| 📚 **Licenciatura** | **Pedagogia** | Unifran | *Concluído (2025)* |
 
 ---
 
