@@ -1,11 +1,10 @@
-
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=33FF33&center=true&vCenter=true&width=850&lines=Yuri+Sidney+Forjaz;Ciência+de+Dados+%26+Machine+Learning;APIs+de+Alta+Performance+com+.NET;Engenharia+de+Software+Enterprise+com+Java" alt="Typing Animation">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=26&pause=1200&color=33FF33&center=true&vCenter=true&width=900&lines=Yuri+Sidney+Forjaz;Engenharia+de+Sistemas+a+Partir+dos+Primeiros+Princ%C3%ADpios;Computa%C3%A7%C3%A3o+de+Baixo+N%C3%ADvel+%26+Sistemas+Determin%C3%ADsticos;Modelagem+Matem%C3%A1tica%2C+F%C3%ADsica+e+Engenharia+de+Produ%C3%A7%C3%A3o" alt="Typing Animation">
   </a>
 </div>
 
-<div align="center" style="margin-top: 20px;">
+<div align="center" style="margin-top: 16px;">
   <a href="mailto:ysidfor@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
   </a>
@@ -15,96 +14,91 @@
   </a>
 </div>
 
-
 ---
 
-### 🚀 Ecossistema de Projetos
+### Arquitetura do Ecossistema (Construção Incremental de Longo Prazo)
 
-Utilizo o recurso de **Organizações do GitHub** para separar meus projetos por tecnologia e nível de complexidade. Abaixo, destaco os principais repositórios de cada hub.
+Estruturo meus repositórios por **domínios de engenharia** e **organizações dedicadas** para que o ecossistema cresça de forma modular ao longo das décadas, sem acoplamento a ferramentas passageiras.
 
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&duration=300&pause=3000&color=00FFFF&center=true&vCenter=true&width=1200&lines=📌+Nota:+Abaixo,+uma+seleção+dos+principais+trabalhos.+Acesse+a+lista+completa+pelo+botão+colorido.;📌+Nota:+Abaixo,+uma+seleção+dos+principais+trabalhos.+Acesse+a+lista+completa+pelo+botão+colorido.+;📌+Nota:+Abaixo,+uma+seleção+dos+principais+trabalhos.+Acesse+a+lista+completa+pelo+botão+colorido.++&v=mensagem_final_neon" alt="Nota Neon" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=16&duration=300&pause=3000&color=00FFFF&center=true&vCenter=true&width=1050&lines=Roadmap+Ativo%3A+Cada+reposit%C3%B3rio+abaixo+representa+um+m%C3%B3dulo+de+engenharia+constru%C3%ADdo+a+partir+dos+primeiros+princ%C3%ADpios." alt="Nota Arquitetura" />
   </a>
 </div>
 <br>
 
-### 🐍 Python Development Hub (Fundamentos & Dados)
+### 1. FORSYD Academy (Currículo Técnico & Primeiros Princípios)
 
-| Destaques | Foco |
-| :--- | :--- |
-| `python-syntax-drills` | Exercícios práticos de sintaxe e estruturas de dados. |
-| `python-web-apps` | Desenvolvimento de aplicações web leves (Flask/Django). |
-| `python-integration-projects` | Integração de scripts Python com outros sistemas. |
+| Repositório / Módulo | Escopo Técnico | Estágio |
+| :--- | :--- | :--- |
+| `FORSYD-ACADEMY` | Arquitetura curricular completa (`T0`–`T25`), DAG de pré-requisitos e governança técnica. | `Em execução` |
+| `t0-logica-circuitos-simulados` | Álgebra booleana, portas universais (`NAND`) e ULA de 8 bits sem sinal em Python puro. | `Próximo` |
+| `t0-aritmetica-ieee754-ponto-fixo` | Complemento de dois, anatomia IEEE 754 e biblioteca determinística de ponto fixo. | `Planejado` |
+| `t1-emulador-cpu-risc16` | Ciclo *Fetch-Decode-Execute*, registradores, MMIO e emulador de CPU RISC de 16 bits. | `Planejado` |
 
 <div align="center">
 
-[![Acessar Python Hub](https://img.shields.io/badge/-Acessar_Python_Dev_Hub-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/python-dev-hub)
+[![Acessar FORSYD Academy](https://img.shields.io/badge/-Organiza%C3%A7%C3%A3o_FORSYD_Academy-1F6FEB?style=for-the-badge&logo=github&logoColor=white)](https://www.google.com)
 
 </div>
 <br>
 
-### #️⃣ C# .NET Backend Hub (Arquitetura & Segurança)
+### 2. FORSYD Systems & Labs (Engenharia de Software, Dados & Simulação)
 
-| Destaques | Foco |
-| :--- | :--- |
-| `csharp-integration-projects` | Mensageria (RabbitMQ) e comunicação assíncrona. |
-| `csharp-microservices-architecture` | Estrutura completa de microsserviços com Docker. |
-| `csharp-security-best-practices` | Implementação de OAuth2, JWT e Identity. |
+| Repositório / Projeto | Escopo Técnico | Estágio |
+| :--- | :--- | :--- |
+| `core-memory-allocators` | Alocadores estáticos (`Arena` e `Pool`) e estruturas de dados *zero-allocation* em C/Rust. | `Planejado` |
+| `local-first-storage-engine` | Motor determinístico de persistência em disco, integridade (CRC-32) e *Write-Ahead Log*. | `Planejado` |
+| `6dof-physics-orbital-sim` | Integradores numéricos (`RK4`), dinâmica de corpo rígido 6-DOF e mecânica orbital. | `Planejado` |
+| `rtos-telemetry-fault-tolerance` | Escalonamento determinístico, filtros de Kalman e recuperação autônoma de falhas (FDIR). | `Planejado` |
 
 <div align="center">
 
-[![Acessar .NET Hub](https://img.shields.io/badge/-Acessar_C%23_.NET_Hub-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)](https://github.com/csharp-dev-hub)
+[![Acessar FORSYD Systems](https://img.shields.io/badge/-Organiza%C3%A7%C3%A3o_FORSYD_Systems-238636?style=for-the-badge&logo=github&logoColor=white)](https://www.google.com)
 
 </div>
 <br>
 
-### ☕ Java Enterprise Hub (DevOps & Scale)
+### 3. Utilitários & Ferramentas Isoladas (Perfil Pessoal)
 
-| Destaques | Foco |
-| :--- | :--- |
-| `java-microservices-architecture` | Spring Cloud, Circuit Breakers e Service Discovery. |
-| `java-testing-and-debugging` | Testes de integração complexos e Testcontainers. |
-| `java-devops-and-ci-cd` | Pipelines de CI/CD, Kubernetes e Observabilidade. |
-
-<div align="center">
-
-[![Acessar Java Hub](https://img.shields.io/badge/-Acessar_Java_Enterprise_Hub-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://github.com/Java-Dev-Hub)
-
-</div>
-<br>
+| Ferramenta | Escopo Técnico | Estágio |
+| :--- | :--- | :--- |
+| `cli-curriculum-organizer` | Automação de padronização, indexação e auditoria de arquivos técnicos e pedagógicos. | `Em uso local` |
+| `academic-arena-engine` | Motor local determinístico (`Python` + `SQLite` + `KaTeX`) para avaliação e telemetria de desempenho. | `Em uso local` |
 
 ---
 
-### 👨‍💻 Sobre Mim
+### Sobre Mim
 
-Sou um profissional com uma trajetória acadêmica interdisciplinar, unindo a lógica das **Ciências Exatas** (Física e Matemática) com a metodologia da **Pedagogia** e a técnica da **Engenharia da Computação**. Minha missão é projetar soluções tecnológicas que sejam tecnicamente excelentes e socialmente impactantes.
+Profissional com formação interdisciplinar que une o rigor matemático das **Ciências Exatas** (Física e Matemática) com a estruturação didática da **Pedagogia** e a visão sistêmica da **Engenharia da Computação** e **Engenharia de Produção**. Foco em projetar sistemas auditáveis, eficientes e sustentáveis no longo prazo.
 
-### 🎓 Formação Acadêmica
+### Formação Acadêmica
 
 | Grau | Curso | Instituição | Status |
 | :--- | :--- | :--- | :--- |
-| 🎓 **Bacharelado** | **Engenharia de Produção** | UNIVESP (Pública) | *Em andamento (2026 - 2029)* |
-| 🎓 **Bacharelado** | **Engenharia da Computação** | UNIVESP (Pública) | *Concluído (2026)* |
-| 🎓 **Bacharelado** | **Tecnologia da Informação** | UNIVESP (Pública) | *Concluído (2023)* |
-| 📚 **Licenciatura** | **Física** | Unifran | *Concluído (2026)* |
-| 📚 **Licenciatura** | **Matemática** | Unifran | *Em andamento (2024 - 2028)* |
-| 📚 **Licenciatura** | **Pedagogia** | Unifran | *Concluído (2025)* |
+| **Bacharelado** | **Engenharia de Produção** | UNIVESP | *Em andamento (2026 – 2029)* |
+| **Bacharelado** | **Engenharia da Computação** | UNIVESP | *Concluído (2026)* |
+| **Bacharelado** | **Tecnologia da Informação** | UNIVESP | *Concluído (2023)* |
+| **Licenciatura** | **Física** | Unifran | *Concluído (2026)* |
+| **Licenciatura** | **Matemática** | Unifran | *Em andamento (2024 – 2028)* |
+| **Licenciatura** | **Pedagogia** | Unifran | *Concluído (2025)* |
 
 ---
 
-### 🛠️ Arsenal Tecnológico
+### Stack & Ferramentas de Engenharia
 
 <p align="center">
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C"/>
+  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust"/>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" alt="C#"/>
-  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET"/>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-  <img src="https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white" alt="Spring"/>
-  <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/QEMU-FF6600?style=for-the-badge&logo=qemu&logoColor=white" alt="QEMU"/>
+  <img src="https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white" alt="LaTeX"/>
 </p>
+
+<div align="center">
+  <sub><i>"Aut inveniam viam aut faciam."</i></sub>
+</div>
