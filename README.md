@@ -1,4 +1,4 @@
-<div align="center"> <a href="https://github.com/Yuri-Sidney-Forjaz"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3200&pause=1400&color=58A6FF&center=true&vCenter=true&width=950&height=55&lines=Yuri+Sidney+Forjaz;Engenharia+de+Sistemas+a+Partir+dos+Primeiros+Princ%C3%ADpios;Arquitetura+Determin%C3%ADstica%2C+Baixo+N%C3%ADvel+%26+Sistemas+Cr%C3%ADticos;Modelagem+Matem%C3%A1tica%2C+F%C3%ADsica+e+Engenharia+de+Produ%C3%A7%C3%A3o" alt="Yuri Sidney Forjaz" /> </a> </div>
+<div align="center"> <a href="https://github.com/YuriSidneyForjaz"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3200&pause=1400&color=58A6FF&center=true&vCenter=true&width=950&height=55&lines=Yuri+Sidney+Forjaz;Engenharia+de+Sistemas+a+Partir+dos+Primeiros+Princ%C3%ADpios;Arquitetura+Determin%C3%ADstica%2C+Baixo+N%C3%ADvel+%26+Sistemas+Cr%C3%ADticos;Modelagem+Matem%C3%A1tica%2C+F%C3%ADsica+e+Engenharia+de+Produ%C3%A7%C3%A3o" alt="Yuri Sidney Forjaz" /> </a> </div>
 
 <div align="center"> <a href="mailto:ysidfor@gmail.com"> <img src="https://img.shields.io/badge/Email-ysidfor%40gmail.com-D14836?style=flat-square&labelColor=161B22&logo=gmail&logoColor=white" alt="Email" /> </a> <a href="https://www.linkedin.com/in/yuri-sidney-forjaz-0431751b4"> <img src="https://img.shields.io/badge/LinkedIn-Yuri%20Sidney%20Forjaz-0A66C2?style=flat-square&labelColor=161B22&logo=linkedin&logoColor=white" alt="LinkedIn" /> </a> <a href="https://github.com/FORSYD-Academy"> <img src="https://img.shields.io/badge/Academy-T0--T25-DA3633?style=flat-square&labelColor=161B22&logo=github&logoColor=white" alt="FORSYD Academy" /> </a> <a href="https://github.com/FORSYD-Systems"> <img src="https://img.shields.io/badge/Systems-Software-238636?style=flat-square&labelColor=161B22&logo=github&logoColor=white" alt="FORSYD Systems" /> </a> <a href="https://github.com/FORSYD-Labs"> <img src="https://img.shields.io/badge/Labs-Simula%C3%A7%C3%A3o-1F6FEB?style=flat-square&labelColor=161B22&logo=github&logoColor=white" alt="FORSYD Labs" /> </a> <a href="https://github.com/FORSYD-Field"> <img src="https://img.shields.io/badge/Field-Sandbox-D29922?style=flat-square&labelColor=161B22&logo=github&logoColor=white" alt="FORSYD Field" /> </a> </div>
 
@@ -22,7 +22,7 @@ Toda arquitetura, biblioteca ou documentação mantida neste ecossistema segue q
 Para manter fronteiras claras entre formação teórica, software determinístico, pesquisa científica e experimentação prática, o ecossistema é estruturado em quatro organizações especializadas vinculadas a este perfil mestre:
 
 ```text
-github.com/Yuri-Sidney-Forjaz (Perfil Mestre & Coordenação do Ecossistema)
+github.com/YuriSidneyForjaz (Perfil Mestre & Coordenação do Ecossistema)
  ├── Organization: FORSYD-Academy   -> Currículo Técnico (T0–T25) e Implementações de Referência
  ├── Organization: FORSYD-Systems   -> Software Local-First, Persistência, Protocolos Binários e CLI
  ├── Organization: FORSYD-Labs      -> Simulação Física, DSP/SDR, Embarcados Bare-Metal e Controle
@@ -120,7 +120,7 @@ Minha formação combina a arquitetura de hardware e software da **Engenharia da
 
 | Grau | Curso | Instituição | Status |
 | :--- | :--- | :--- | :--- |
-| **Bacharelado** | **Engenharia de Produção** | UNIVESP (Pública) | *Em andamento (2026 – 2029)* |
+| **Bacharelado** | **Engenharia de Produção** | UNIVESP (Pública) | *Em andamento (2026 – 2031)* |
 | **Bacharelado** | **Engenharia da Computação** | UNIVESP (Pública) | *Concluído (2026)* |
 | **Bacharelado** | **Tecnologia da Informação** | UNIVESP (Pública) | *Concluído (2023)* |
 | **Licenciatura** | **Física** | Unifran | *Concluído (2026)* |
